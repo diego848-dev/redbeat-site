@@ -2,428 +2,108 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>Music Player e Bloqueador de Chamadas para Android</title>
-
-    <meta name="description"
-              content="Conheça os apps Music Player e Bloqueador de Chamadas para Android. Ouça suas músicas, organize playlists e controle chamadas de números fora dos contatos.">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8fc">
+    <meta name="description" content="Conheça os aplicativos AppZone: ferramentas para organizar sua jornada, ouvir música e controlar chamadas no Android.">
+    <title>AppZone — Tecnologia que simplifica sua vida</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- BANNER DE APOIO NO TOPO -->
-<div class="top-banner">
-    <span>❤️ Ajude o projeto: envie um Pix para o desenvolvedor</span>
-    <a href="#support">Fazer Pix</a>
-</div>
-
-<header class="navbar">
-    <div class="logo">
-        <span class="logo-icon">♫</span>
-        <span>Apps Android</span>
-    </div>
-
-    <nav>
-        <a href="#apps">Aplicativos</a>
-        <a href="#features">Recursos</a>
-        <a href="#how-to">Como baixar</a>
-        <a href="#support">Apoiar</a>
-    </nav>
-
-    <a href="#download" class="nav-button">Baixar APK</a>
-</header>
-
-<section class="app-download-banner" aria-label="Baixe os aplicativos para Android">
-    <a class="quick-app-download player-quick-download" href="apk/player.apk" download>
-        <img src="assets/player-icon.webp" alt="" width="64" height="64">
-        <span class="quick-app-copy">
-            <strong>Music Player</strong>
-            <small>Seu som. Seu ritmo. Baixar para Android</small>
-        </span>
-        <span class="quick-app-action" aria-hidden="true">↓</span>
-    </a>
-    <a class="quick-app-download blocker-quick-download" href="apk/bloqueador.apk" download>
-        <img src="assets/call-blocker-icon.webp" alt="" width="64" height="64">
-        <span class="quick-app-copy">
-            <strong>Bloqueador de Chamadas</strong>
-            <small>Mais controle sobre chamadas. Baixar para Android</small>
-        </span>
-        <span class="quick-app-action" aria-hidden="true">↓</span>
-    </a>
-</section>
-
-<main>
-
-    <!-- APP CATALOG -->
-    <section id="apps" class="app-store">
-        <div class="app-store-heading">
-            <span>APLICATIVOS PARA ANDROID</span>
-            <h1>Escolha o app<br>para o seu dia.</h1>
-            <p>Do seu acervo de músicas ao controle das chamadas: conheça os dois aplicativos.</p>
-        </div>
-
-        <nav class="app-picker" aria-label="Navegar pelos aplicativos">
-            <a class="app-tab player-tab" href="#player-app-card">Music Player</a>
-            <a class="app-tab blocker-tab" href="#blocker-app-card">Bloqueador de Chamadas</a>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="AppZone — início">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span>AppZone</span>
+        </a>
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="#apps">Aplicativos</a>
+            <a href="#sobre">Sobre</a>
         </nav>
+        <a class="header-link" href="#apps">Explorar apps <span aria-hidden="true">↗</span></a>
+    </header>
 
-        <div class="app-catalog">
-            <article class="app-card player-card" id="player-app-card" aria-labelledby="player-app-title">
-                <div class="app-card-content">
-                    <div class="badge"><span></span>PLAYER DE MÚSICA / ANDROID</div>
-                    <h2 id="player-app-title">Music Player</h2>
-                    <p>Seu som. Seu ritmo. Reproduza as músicas do seu dispositivo, favorite faixas e organize playlists.</p>
-                    <ul class="app-highlights">
-                        <li>Encontre músicas no seu dispositivo</li>
-                        <li>Favoritos sempre à mão</li>
-                        <li>Playlists para cada momento</li>
-                    </ul>
-                    <div class="app-card-actions">
-                        <a href="apk/player.apk" class="download-button" download>
-                            <span>↓</span>
-                            Baixar Music Player
-                        </a>
-                        <a href="#features" class="secondary-button">Ver recursos</a>
+    <main id="conteudo">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> SEU PRÓXIMO APP FAVORITO</p>
+                <h1>Tecnologia que<br><span>simplifica sua vida.</span></h1>
+                <p class="hero-description">Conheça nossos aplicativos e descubra novas ferramentas para o seu dia a dia.</p>
+                <a class="button button-primary" href="#apps">Explorar aplicativos <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-tile tile-main"><span class="tile-symbol">A</span><span class="tile-caption">AppZone</span></div>
+                <div class="hero-tile tile-small tile-music">♫</div>
+                <div class="hero-tile tile-small tile-time">◷</div>
+                <div class="hero-tile tile-small tile-call">⌕</div>
+                <span class="hero-spark spark-one">✦</span>
+                <span class="hero-spark spark-two">✳</span>
+            </div>
+            <a class="hero-scroll" href="#apps"><span aria-hidden="true">↓</span> Descubra os aplicativos</a>
+        </section>
+
+        <section class="catalog section-shell" id="apps" aria-labelledby="catalog-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FEITOS PARA O SEU DIA A DIA</p>
+                    <h2 id="catalog-title">Aplicativos</h2>
+                </div>
+                <p>Ferramentas práticas, criadas para deixar a rotina mais simples.</p>
+            </div>
+
+            <div class="app-grid">
+                <article class="app-card" aria-labelledby="app-meu-ponto">
+                    <div class="app-card-top">
+                        <img class="app-icon" src="assets/meu-ponto-icon.png" alt="Ícone do Meu Ponto" width="88" height="88">
+                        <span class="app-category">Produtividade</span>
                     </div>
-                </div>
+                    <h3 id="app-meu-ponto">Meu Ponto</h3>
+                    <p>Registre e acompanhe sua jornada de trabalho com praticidade.</p>
+                    <a class="card-link" href="apps/meu-ponto.html">Conhecer aplicativo <span aria-hidden="true">→</span></a>
+                </article>
 
-                <div class="phone-area player-preview" aria-label="Prévia do Music Player">
-                    <div class="glow"></div>
-                    <div class="phone">
-                        <div class="phone-screen">
-                            <div class="status">
-                                <span>9:41</span>
-                                <span>● ● ●</span>
-                            </div>
-                            <div class="player-top">
-                                <span>♪</span>
-                                <span>Music Player</span>
-                                <span>•••</span>
-                            </div>
-                            <div class="album">
-                                <div class="album-art"><span>♫</span></div>
-                            </div>
-                            <div class="song">
-                                <h3>Seu som favorito</h3>
-                                <p>Music Player</p>
-                            </div>
-                            <div class="progress"><div></div></div>
-                            <div class="time">
-                                <span>1:24</span>
-                                <span>3:45</span>
-                            </div>
-                            <div class="controls">
-                                <span>↶</span>
-                                <span>◀</span>
-                                <button aria-label="Reproduzir">▶</button>
-                                <span>▶</span>
-                                <span>↷</span>
-                            </div>
-                        </div>
+                <article class="app-card" aria-labelledby="app-music-player">
+                    <div class="app-card-top">
+                        <img class="app-icon" src="assets/player-icon.webp" alt="Ícone do Music Player" width="88" height="88">
+                        <span class="app-category">Música e áudio</span>
                     </div>
-                </div>
-            </article>
+                    <h3 id="app-music-player">Music Player</h3>
+                    <p>Reproduza as músicas do seu dispositivo e organize seus favoritos.</p>
+                    <a class="card-link" href="apps/music-player.html">Conhecer aplicativo <span aria-hidden="true">→</span></a>
+                </article>
 
-            <article class="app-card blocker-card" id="blocker-app-card" aria-labelledby="blocker-app-title">
-                <div class="app-card-content">
-                    <div class="badge"><span></span>PRIVACIDADE / ANDROID</div>
-                    <h2 id="blocker-app-title">Bloqueador de Chamadas</h2>
-                    <p>Mais controle sobre quem pode chamar. Bloqueie números que não estão salvos nos seus contatos.</p>
-                    <ul class="app-highlights">
-                        <li>Ative ou desative a proteção quando quiser</li>
-                        <li>Notificações de chamadas bloqueadas</li>
-                        <li>Consulte o histórico de bloqueios</li>
-                    </ul>
-                    <div class="app-card-actions">
-                        <a href="apk/bloqueador.apk" class="download-button" download>
-                            <span>↓</span>
-                            Baixar Bloqueador de Chamadas
-                        </a>
-                        <a href="#blocker-details" class="secondary-button">Ver recursos</a>
+                <article class="app-card" aria-labelledby="app-bloqueador">
+                    <div class="app-card-top">
+                        <img class="app-icon" src="assets/call-blocker-icon.webp" alt="Ícone do Bloqueador de Chamadas" width="88" height="88">
+                        <span class="app-category">Utilidades</span>
                     </div>
-                </div>
-
-                <div class="phone-area blocker-art" aria-label="Prévia do Bloqueador de Chamadas">
-                    <div class="blocker-panel">
-                        <div class="blocker-heading">
-                            <span class="blocker-mark">✓</span>
-                            <div>
-                                <span>PROTEÇÃO DE CHAMADAS</span>
-                                <strong>Bloqueador de Chamadas</strong>
-                            </div>
-                            <span class="blocker-menu">•••</span>
-                        </div>
-                        <div class="blocker-protection">
-                            <div>
-                                <span>Proteção de chamadas</span>
-                                <strong>Controle de bloqueio</strong>
-                            </div>
-                            <span class="blocker-switch" aria-hidden="true"><span></span></span>
-                        </div>
-                        <div class="blocker-rule">
-                            <span class="blocker-rule-icon">◎</span>
-                            <div>
-                                <strong>Números fora dos contatos</strong>
-                                <span>Chamadas bloqueadas</span>
-                            </div>
-                        </div>
-                        <div class="blocker-notice">
-                            <span class="blocker-notice-icon">↘</span>
-                            <div>
-                                <strong>Avisos de chamadas</strong>
-                                <span>Notificações quando uma chamada é bloqueada</span>
-                            </div>
-                        </div>
-                        <div class="blocker-footer">Seu telefone. Suas regras.</div>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- FEATURES -->
-    <section id="features" class="features">
-        <div class="section-title reveal">
-            <span>EXPERIÊNCIA</span>
-            <h2>Feito para quem<br>ama música.</h2>
-        </div>
-
-        <div class="feature-grid">
-            <article class="feature-card reveal">
-                <div class="feature-icon">♫</div>
-                <h3>Seu acervo</h3>
-                <p>Encontre e reproduza suas músicas diretamente no seu dispositivo.</p>
-            </article>
-            <article class="feature-card reveal">
-                <div class="feature-icon">♡</div>
-                <h3>Favoritos</h3>
-                <p>Tenha suas músicas favoritas sempre à mão.</p>
-            </article>
-            <article class="feature-card reveal">
-                <div class="feature-icon">▣</div>
-                <h3>Playlists</h3>
-                <p>Organize suas músicas e crie playlists para cada momento.</p>
-            </article>
-            <article class="feature-card reveal">
-                <div class="feature-icon">◉</div>
-                <h3>Player moderno</h3>
-                <p>Interface elegante, simples e agradável para controlar sua música.</p>
-            </article>
-        </div>
-    </section>
-
-    <section id="blocker-details" class="blocker-details">
-        <div class="section-title reveal">
-            <span>CHAMADAS / PRIVACIDADE</span>
-            <h2>Mais tranquilidade<br>no seu dia.</h2>
-            <p>O Bloqueador de Chamadas filtra números que não estão salvos nos contatos do seu aparelho.</p>
-        </div>
-
-        <div class="feature-grid blocker-feature-grid">
-            <article class="feature-card reveal">
-                <div class="feature-icon">⊘</div>
-                <h3>Filtro de chamadas</h3>
-                <p>Chamadas de números fora dos seus contatos são bloqueadas automaticamente quando a proteção está ativa.</p>
-            </article>
-            <article class="feature-card reveal">
-                <div class="feature-icon">◉</div>
-                <h3>Você no controle</h3>
-                <p>Ative ou desative o bloqueio pelo controle principal do aplicativo.</p>
-            </article>
-            <article class="feature-card reveal">
-                <div class="feature-icon">♧</div>
-                <h3>Avisos de bloqueio</h3>
-                <p>Receba notificações locais quando uma chamada for bloqueada.</p>
-            </article>
-        </div>
-    </section>
-
-    <!-- HOW TO DOWNLOAD (TELEGRAM) -->
-    <section id="how-to" class="how-to">
-        <div class="section-title reveal">
-            <span>BAIXE MÚSICAS GRÁTIS</span>
-            <h2>Como conseguir<br>suas músicas</h2>
-            <p>Use o bot do Telegram para baixar qualquer música gratuitamente e depois reproduza no Music Player.</p>
-        </div>
-
-        <div class="steps-grid">
-            <div class="step-card reveal">
-                <div class="step-number">1</div>
-                <h3>Abra o bot no Telegram</h3>
-                <p>Toque no botão abaixo e inicie o bot <strong>@vkmusic_bot</strong> no Telegram.</p>
+                    <h3 id="app-bloqueador">Bloqueador de Chamadas</h3>
+                    <p>Tenha mais controle sobre chamadas de números fora dos seus contatos.</p>
+                    <a class="card-link" href="apps/bloqueador.html">Conhecer aplicativo <span aria-hidden="true">→</span></a>
+                </article>
             </div>
-            <div class="step-card reveal">
-                <div class="step-number">2</div>
-                <h3>Envie o nome da música</h3>
-                <p>Digite o nome da música ou do artista que deseja baixar.</p>
+        </section>
+
+        <section class="about section-shell" id="sobre" aria-labelledby="about-title">
+            <div class="about-mark" aria-hidden="true"><span>A</span></div>
+            <div class="about-copy">
+                <p class="eyebrow">SOBRE A APPZONE</p>
+                <h2 id="about-title">Tecnologia feita para simplificar.</h2>
+                <p>A AppZone reúne aplicativos Android criados por Diego de Jesus para ajudar em tarefas do dia a dia.</p>
             </div>
-            <div class="step-card reveal">
-                <div class="step-number">3</div>
-                <h3>Baixe o arquivo</h3>
-                <p>O bot enviará o arquivo de áudio. Toque para baixar no seu dispositivo.</p>
-            </div>
-            <div class="step-card reveal">
-                <div class="step-number">4</div>
-                <h3>Reproduza no Music Player</h3>
-                <p>Abra o Music Player e toque na música baixada. Simples assim!</p>
-            </div>
-        </div>
+        </section>
+    </main>
 
-        <div class="telegram-cta reveal">
-            <a href="https://telegram.im/@vkmusic_bot?lang=pt"
-               target="_blank"
-               rel="noopener"
-               class="telegram-button">
-                <span>✈</span>
-                Abrir bot no Telegram
-            </a>
-            <small>Grátis • Ilimitado • Direto no seu Android</small>
-        </div>
-    </section>
-
-    <!-- DOWNLOAD -->
-    <section id="download" class="download-section">
-        <div class="download-box reveal">
-            <div class="download-glow"></div>
-            <span class="download-label">APLICATIVOS PARA ANDROID</span>
-            <h2>Escolha seu<br><strong>aplicativo.</strong></h2>
-            <p>Music Player e Bloqueador de Chamadas para Android. Baixe os apps direto para o seu dispositivo.</p>
-
-            <div class="download-options">
-                <a href="apk/player.apk" class="download-main" id="downloadButton" download>
-                    <span>↓</span>
-                    Baixar Music Player
-                </a>
-                <a href="apk/bloqueador.apk" class="download-main blocker-download" download>
-                    <span>↓</span>
-                    Baixar Bloqueador de Chamadas
-                </a>
-            </div>
-
-            <small>Download direto • Android</small>
-
-            <!-- Mensagem persuasiva pós-download -->
-            <div class="download-message" id="downloadMessage">
-                ❤️ Ajude o desenvolvedor a manter o app gratuito.
-                <a href="#support">Saiba como</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- SUPPORT / APOIE -->
-    <section id="support" class="support">
-        <div class="support-box reveal">
-            <span class="support-label">APOIE O PROJETO</span>
-            <h2>Ajude o desenvolvedor<br>a manter o app gratuito.</h2>
-            <p class="repeat-phrase">Ajude o desenvolvedor a manter o app gratuito.</p>
-
-            <div class="developer-bio">
-                <div class="developer-avatar">👨‍💻</div>
-                <div class="developer-info">
-                    <h3>Diego de Jesus</h3>
-                    <p>Estudante, criador e mantenedor do Music Player e do Bloqueador de Chamadas.<br>
-                    Formado em Análise e Desenvolvimento de Sistemas.</p>
-                </div>
-            </div>
-
-            <div class="pix-area">
-                <p>💠 Envie qualquer valor via Pix</p>
-                <div class="pix-key-container">
-                    <code id="pixKey">61136973397</code>
-                    <button id="copyPix" class="copy-button">Copiar</button>
-                </div>
-                <small>Qualquer valor ajuda a manter o app livre de anúncios.</small>
-            </div>
-
-            <a href="#download" class="back-download">← Voltar para download</a>
-        </div>
-    </section>
-
-</main>
-
-<footer>
-    <div class="logo">
-        <span class="logo-icon">♫</span>
-        Music Player e Bloqueador de Chamadas
-    </div>
-    <p>Music Player e Bloqueador de Chamadas para Android.</p>
-    <span class="copyright">© 2026</span>
-</footer>
-
-<!-- Toast para cópia -->
-<div id="toast" class="toast">Chave Pix copiada!</div>
-
-<script>
-    // Revelação suave ao rolar
-    const revealElements = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
-    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
-    revealElements.forEach(el => observer.observe(el));
-
-    // Smooth scroll para âncoras
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-            const target = document.querySelector(targetId);
-            if (target) {
-                e.preventDefault();
-                const appPickerLink = this.closest('.app-picker');
-                target.scrollIntoView({
-                    behavior: 'smooth',
-                    block: appPickerLink ? 'nearest' : 'start',
-                    inline: appPickerLink ? 'start' : 'nearest'
-                });
-            }
-        });
-    });
-
-    // Copiar chave Pix
-    const copyButton = document.getElementById('copyPix');
-    const toast = document.getElementById('toast');
-    copyButton.addEventListener('click', () => {
-        const pixKey = document.getElementById('pixKey').innerText;
-        navigator.clipboard.writeText(pixKey).then(() => {
-            copyButton.textContent = 'Copiado!';
-            toast.classList.add('show');
-            setTimeout(() => {
-                copyButton.textContent = 'Copiar';
-                toast.classList.remove('show');
-            }, 2000);
-        }).catch(() => {
-            const textarea = document.createElement('textarea');
-            textarea.value = pixKey;
-            document.body.appendChild(textarea);
-            textarea.select();
-            document.execCommand('copy');
-            document.body.removeChild(textarea);
-            copyButton.textContent = 'Copiado!';
-            toast.classList.add('show');
-            setTimeout(() => {
-                copyButton.textContent = 'Copiar';
-                toast.classList.remove('show');
-            }, 2000);
-        });
-    });
-
-    // Mostrar mensagem após clicar em download
-    const downloadBtn = document.getElementById('downloadButton');
-    const downloadMessage = document.getElementById('downloadMessage');
-    downloadBtn.addEventListener('click', () => {
-        downloadMessage.style.display = 'block';
-        setTimeout(() => {
-            downloadMessage.style.display = 'none';
-        }, 5000);
-    });
-</script>
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">A</span>
+            <span>AppZone</span>
+        </a>
+        <p>Tecnologia que simplifica sua vida.</p>
+        <span class="copyright">© 2026 AppZone</span>
+    </footer>
 
 </body>
 </html>
