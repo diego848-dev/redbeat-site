@@ -58,8 +58,10 @@ a:focus-visible, button:focus-visible {
     background:
         radial-gradient(ellipse at 82% 50%, rgba(84, 105, 255, 0.45), transparent 38%),
         linear-gradient(110deg, #101a3c, #172b62 55%, #20245b);
+    background-size: 180% 180%;
     color: #fff;
     isolation: isolate;
+    animation: daily-feature-background 7s ease-in-out infinite alternate;
 }
 
 .daily-feature::before, .daily-feature::after {
@@ -97,17 +99,39 @@ a:focus-visible, button:focus-visible {
     gap: 24px;
     margin: 0 auto;
     text-decoration: none;
+    isolation: isolate;
 }
 
-.daily-feature-copy { display: grid; gap: 2px; }
-
-.daily-feature-label {
-    color: #9eeeff;
-    font-size: 0.68rem;
-    font-weight: 780;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
+.daily-feature-link::before, .daily-feature-link::after {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    pointer-events: none;
 }
+
+.daily-feature-link::before {
+    top: -30%;
+    bottom: -30%;
+    left: -40%;
+    width: 38%;
+    background: linear-gradient(90deg, transparent, rgba(125, 235, 255, 0.28), rgba(255, 255, 255, 0.12), transparent);
+    transform: skewX(-22deg) translateX(-220%);
+    animation: daily-feature-shine 3.8s ease-in-out infinite;
+}
+
+.daily-feature-link::after {
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #66f1ff 35%, #d17aff 70%, transparent);
+    box-shadow: 0 0 16px rgba(100, 226, 255, 0.8);
+    transform: scaleX(0.35);
+    transform-origin: left;
+    animation: daily-feature-scan 2.4s ease-in-out infinite alternate;
+}
+
+.daily-feature-copy { position: relative; z-index: 1; display: grid; gap: 3px; }
 
 .daily-feature-title {
     color: #fff;
@@ -120,6 +144,8 @@ a:focus-visible, button:focus-visible {
 .daily-feature-description { color: #d2dcf5; font-size: 0.86rem; }
 
 .daily-feature-cta {
+    position: relative;
+    z-index: 1;
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -128,10 +154,12 @@ a:focus-visible, button:focus-visible {
     border: 1px solid rgba(191, 215, 255, 0.35);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 rgba(98, 222, 255, 0);
     color: #fff;
     font-size: 0.82rem;
     font-weight: 700;
     transition: background 180ms ease, transform 180ms ease;
+    animation: daily-feature-cta-pulse 1.8s ease-in-out infinite;
 }
 
 .daily-feature-link:hover .daily-feature-cta {
@@ -140,22 +168,44 @@ a:focus-visible, button:focus-visible {
 }
 
 .daily-feature-icon {
+    position: relative;
+    z-index: 1;
     order: 1;
     width: 76px;
     height: 76px;
     border: 1px solid rgba(255, 255, 255, 0.55);
     border-radius: 22px;
-    box-shadow: 0 0 24px rgba(99, 199, 255, 0.3), 0 10px 28px rgba(4, 9, 31, 0.28);
+    box-shadow: 0 0 30px rgba(99, 199, 255, 0.48), 0 10px 28px rgba(4, 9, 31, 0.28);
     object-fit: cover;
-    animation: daily-feature-float 3.2s ease-in-out infinite;
+    animation: daily-feature-float 2.4s ease-in-out infinite, daily-feature-icon-glow 2.4s ease-in-out infinite;
 }
 
 @keyframes daily-feature-drift {
-    to { transform: translate(-18px, 12px) scale(1.08); }
+    to { transform: translate(32px, -18px) scale(1.2) rotate(24deg); }
+}
+
+@keyframes daily-feature-background {
+    to { background-position: 100% 50%; }
+}
+
+@keyframes daily-feature-shine {
+    45%, 100% { transform: skewX(-22deg) translateX(430%); }
+}
+
+@keyframes daily-feature-scan {
+    to { transform: scaleX(1); }
+}
+
+@keyframes daily-feature-cta-pulse {
+    50% { border-color: rgba(142, 235, 255, 0.8); box-shadow: 0 0 22px rgba(98, 222, 255, 0.3); }
 }
 
 @keyframes daily-feature-float {
-    50% { transform: translateY(-4px) rotate(2deg); }
+    50% { transform: translateY(-8px) rotate(6deg) scale(1.06); }
+}
+
+@keyframes daily-feature-icon-glow {
+    50% { box-shadow: 0 0 42px rgba(99, 199, 255, 0.8), 0 0 62px rgba(206, 106, 255, 0.45), 0 14px 34px rgba(4, 9, 31, 0.38); }
 }
 
 .site-header {
@@ -613,7 +663,6 @@ a:focus-visible, button:focus-visible {
     }
     .daily-feature-copy { grid-area: copy; min-width: 0; }
     .daily-feature-icon { grid-area: icon; align-self: center; width: 58px; height: 58px; flex: 0 0 58px; border-radius: 17px; }
-    .daily-feature-label { font-size: 0.58rem; }
     .daily-feature-description { max-width: 230px; font-size: 0.75rem; line-height: 1.35; }
     .daily-feature-cta { grid-area: cta; justify-self: start; gap: 5px; margin-left: 0; padding: 8px 10px; font-size: 0.7rem; }
     .site-header { min-height: 68px; padding: 10px 20px; gap: 12px; }
