@@ -51,6 +51,113 @@ a:focus-visible, button:focus-visible {
 
 .skip-link:focus { transform: translateY(0); }
 
+.daily-feature {
+    position: relative;
+    overflow: hidden;
+    padding: 14px max(6vw, calc((100vw - 1240px) / 2));
+    background:
+        radial-gradient(ellipse at 82% 50%, rgba(84, 105, 255, 0.45), transparent 38%),
+        linear-gradient(110deg, #101a3c, #172b62 55%, #20245b);
+    color: #fff;
+    isolation: isolate;
+}
+
+.daily-feature::before, .daily-feature::after {
+    position: absolute;
+    z-index: -1;
+    width: 240px;
+    aspect-ratio: 1;
+    border: 1px solid rgba(109, 231, 255, 0.2);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+
+.daily-feature::before {
+    top: -150px;
+    right: 12%;
+    box-shadow: 0 0 0 22px rgba(109, 231, 255, 0.035), 0 0 0 48px rgba(153, 101, 255, 0.04);
+    animation: daily-feature-drift 9s ease-in-out infinite alternate;
+}
+
+.daily-feature::after {
+    right: 12%;
+    bottom: -205px;
+    border-color: rgba(215, 120, 255, 0.26);
+    box-shadow: 0 0 38px rgba(99, 174, 255, 0.2);
+    animation: daily-feature-drift 7s ease-in-out infinite alternate-reverse;
+}
+
+.daily-feature-link {
+    position: relative;
+    display: flex;
+    width: min(100%, 1240px);
+    min-height: 100px;
+    align-items: center;
+    gap: 24px;
+    margin: 0 auto;
+    text-decoration: none;
+}
+
+.daily-feature-copy { display: grid; gap: 2px; }
+
+.daily-feature-label {
+    color: #9eeeff;
+    font-size: 0.68rem;
+    font-weight: 780;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.daily-feature-title {
+    color: #fff;
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    font-weight: 760;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+}
+
+.daily-feature-description { color: #d2dcf5; font-size: 0.86rem; }
+
+.daily-feature-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    padding: 10px 15px;
+    border: 1px solid rgba(191, 215, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    transition: background 180ms ease, transform 180ms ease;
+}
+
+.daily-feature-link:hover .daily-feature-cta {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.17);
+}
+
+.daily-feature-icon {
+    order: 1;
+    width: 76px;
+    height: 76px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 22px;
+    box-shadow: 0 0 24px rgba(99, 199, 255, 0.3), 0 10px 28px rgba(4, 9, 31, 0.28);
+    object-fit: cover;
+    animation: daily-feature-float 3.2s ease-in-out infinite;
+}
+
+@keyframes daily-feature-drift {
+    to { transform: translate(-18px, 12px) scale(1.08); }
+}
+
+@keyframes daily-feature-float {
+    50% { transform: translateY(-4px) rotate(2deg); }
+}
+
 .site-header {
     position: sticky;
     z-index: 10;
@@ -497,6 +604,18 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 620px) {
     html { scroll-padding-top: 80px; }
+    .daily-feature { padding: 12px 20px; }
+    .daily-feature-link {
+        min-height: 86px;
+        grid-template: "copy icon" auto "cta icon" auto / minmax(0, 1fr) 58px;
+        display: grid;
+        gap: 4px 12px;
+    }
+    .daily-feature-copy { grid-area: copy; min-width: 0; }
+    .daily-feature-icon { grid-area: icon; align-self: center; width: 58px; height: 58px; flex: 0 0 58px; border-radius: 17px; }
+    .daily-feature-label { font-size: 0.58rem; }
+    .daily-feature-description { max-width: 230px; font-size: 0.75rem; line-height: 1.35; }
+    .daily-feature-cta { grid-area: cta; justify-self: start; gap: 5px; margin-left: 0; padding: 8px 10px; font-size: 0.7rem; }
     .site-header { min-height: 68px; padding: 10px 20px; gap: 12px; }
     .brand { gap: 8px; font-size: 1.1rem; }
     .brand-mark { width: 32px; height: 32px; border-radius: 10px; }
