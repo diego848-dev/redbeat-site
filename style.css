@@ -417,11 +417,22 @@ a:focus-visible, button:focus-visible {
     flex: 0 0 76px;
     width: 76px;
     height: 76px;
+    --neon-orbit-origin: 46px;
 }
 
 .neon-card-art .app-icon { width: 100%; height: 100%; }
 
-.neon-card-art::before {
+.neon-detail-art {
+    position: relative;
+    flex: 0 0 104px;
+    width: 104px;
+    height: 104px;
+    --neon-orbit-origin: 60px;
+}
+
+.neon-detail-art .detail-icon { width: 100%; height: 100%; }
+
+.neon-card-art::before, .neon-detail-art::before {
     position: absolute;
     z-index: 1;
     top: -8px;
@@ -433,11 +444,11 @@ a:focus-visible, button:focus-visible {
     box-shadow: 0 0 7px 3px #4bf6ff, 0 0 18px 5px rgba(235, 65, 255, 0.9);
     content: "";
     pointer-events: none;
-    transform-origin: 5px 46px;
+    transform-origin: 5px var(--neon-orbit-origin);
     animation: neon-card-orbit 1.8s linear infinite;
 }
 
-.neon-card-art::after {
+.neon-card-art::after, .neon-detail-art::after {
     position: absolute;
     inset: -8px;
     border: 2px solid rgba(69, 226, 255, 0.55);
@@ -519,6 +530,7 @@ a:focus-visible, button:focus-visible {
     .back-link { margin-bottom: 20px; }
     .detail-hero { grid-template-columns: 76px minmax(0, 1fr); gap: 16px; padding: 20px; border-radius: 19px; }
     .detail-icon { width: 72px; height: 72px; border-radius: 19px; }
+    .neon-detail-art { flex-basis: 72px; width: 72px; height: 72px; --neon-orbit-origin: 44px; }
     .detail-hero h1 { font-size: 1.65rem; }
     .detail-hero p { grid-column: 1 / -1; font-size: 0.93rem; }
     .download-row { align-items: flex-start; flex-direction: column; gap: 9px; }
